@@ -1,1 +1,45 @@
-# claude
+# Claude Launcher
+
+**Your quick gateway to Claude AI.**
+
+A Projectverse desktop utility designed to make opening Claude easier and faster.
+
+## ✨ About
+
+Claude Launcher is a lightweight launcher for accessing Claude AI from your desktop.
+
+No need to search for Claude every time — launch it directly from your Projectverse app.
+
+## 🚀 Features
+
+- Quick access to Claude AI
+- Simple, clean interface
+- Projectverse branding
+- Lightweight launcher concept
+- Easy desktop access
+
+## 📦 Installation
+
+1. Download Claude Launcher from the Releases section.
+2. Extract the application files if packaged in an archive.
+3. Run the launcher executable.
+4. Use the launcher to open Claude.
+
+## 🤖 About Claude AI
+
+Claude is an AI assistant developed by **Anthropic**.
+
+Official website: https://claude.com/
+
+## 🏆 Credits
+
+- **Project:** Projectverse
+- **Launcher:** Projectverse
+- **Original Claude AI creator and developer:** Anthropic
+- **Claude website:** https://claude.com/
+
+Claude and Anthropic are trademarks of Anthropic. Claude Launcher is an independent, unofficial Projectverse project and is not affiliated with, endorsed by, or sponsored by Anthropic.
+
+## 🌌 Projectverse
+
+**ONE TEAM. MANY IDEAS. INFINITE POSSIBILITIES.**
