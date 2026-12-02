@@ -30,6 +30,8 @@ No need to search for Claude every time — launch it directly from your Project
 Claude is an AI assistant developed by **Anthropic**.
 
 Official website: https://claude.com/
+### funny thing
+claude launcher is made by claude itself
 
 ## 🏆 Credits
 
