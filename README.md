@@ -24,6 +24,9 @@ No need to search for Claude every time — launch it directly from your Project
 2. Extract the application files if packaged in an archive.
 3. Run the launcher executable.
 4. Use the launcher to open Claude.
+## how to run ??
+- 1 first go and sign in with your account or make a new one
+- boom ready start creating making and chatting
 
 ## 🤖 About Claude AI
 
